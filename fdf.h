@@ -6,7 +6,7 @@
 /*   By: mberger <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2014/12/03 14:33:05 by mberger           #+#    #+#             */
-/*   Updated: 2014/12/11 02:37:29 by mberger          ###   ########.fr       */
+/*   Updated: 2014/12/12 17:24:08 by mberger          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,8 +20,8 @@ typedef struct	s_env
 
 typedef struct	s_point
 {
-	float 		x;
-	float		y;
+	double 		x;
+	double		y;
 }				point;
 
 int		get_int_len(int n);
